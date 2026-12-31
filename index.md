@@ -2,7 +2,7 @@
 
 Need help with 3ball? Email **3ballballball@proton.me** and we'll get back to you as soon as we can.
 
-When reporting a bug, it helps to include your device model (e.g. iPhone 15) and what you were doing when it happened.
+If you're reporting a bug, it helps us to include your device model (e.g. iPhone 15) and what you were doing when it happened.
 
 ## Common questions
 
